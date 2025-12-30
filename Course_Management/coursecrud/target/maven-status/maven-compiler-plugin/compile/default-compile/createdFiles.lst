@@ -1,0 +1,4 @@
+com\example\coursecrud\CoursecrudApplication.class
+com\example\coursecrud\entity\Course.class
+com\example\coursecrud\controller\CourseController.class
+com\example\coursecrud\repository\CourseRepository.class
